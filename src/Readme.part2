@@ -1,0 +1,13 @@
+# Java ArrayList Practice (Tasks 11–20)
+## Tasks Overview
+
+11. Find common elements between two ArrayLists of countries
+12. Remove all strings with even length from an ArrayList
+13. Find the shortest string in an ArrayList
+14. Replace all vowels in each string with ™
+15. Split numbers into even and odd ArrayLists
+16. Rotate elements of an ArrayList by 2 positions
+17. Remove all null values from an ArrayList
+18. Find the second largest string by length
+19. Replace each string with its length
+20. Create and print a nested ArrayList (ArrayList of ArrayLists)
